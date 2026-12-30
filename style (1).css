@@ -1,0 +1,220 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #A7E92F;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* NAVIGATION MENU */
+nav {
+    background-color: #222;
+    text-align: center;
+    padding: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 20px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #00a86b;
+    border-radius: 5px;
+    color: white;
+}
+
+/* MAIN CONTAINER */
+.container,
+section {
+    background-color: white;
+    width: 85%;
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* HEADINGS */
+h2 {
+    color: #009b63;
+    border-bottom: 2px solid #00a86b;
+    padding-bottom: 8px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #007f50;
+    margin-bottom: 10px;
+}
+
+/* PARAGRAPHS */
+p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* LISTS */
+ul, ol {
+    padding-left: 30px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+/* SURVEY INFORMATION */
+.info {
+    background-color: #f0f8d8;
+    padding: 20px;
+    border-left: 5px solid #a5d600;
+    line-height: 1.7;
+    border-radius: 5px;
+}
+
+.info p {
+    margin-bottom: 10px;
+}
+
+/* FORMS */
+form {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+input, select, textarea {
+    width: 100%;
+    max-width: 450px;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* GOOGLE FORM */
+iframe {
+    width: 100%;
+    height: 650px;
+    border: none;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* QR CODE SECTION */
+.qr {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.qr img {
+    width: 180px;
+    height: 180px;
+    margin: 15px;
+}
+
+/* BUTTONS */
+input[type="submit"],
+button,
+.link {
+    display: inline-block;
+    background-color: #00a86b;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover,
+button:hover,
+.link:hover {
+    background-color: #007f50;
+}
+
+/* HORIZONTAL LINE */
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media screen and (max-width: 600px) {
+
+    .container,
+    section {
+        width: 94%;
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 8px;
+        margin: 5px;
+    }
+
+    iframe {
+        height: 550px;
+    }
+
+    input, select, textarea {
+        max-width: 100%;
+    }
+
+    .qr img {
+        width: 150px;
+        height: 150px;
+    }
+}
