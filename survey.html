@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>inDrive Survey</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>inDrive User Survey</h1>
+    <p>Share Your Experience With Us</p>
+    <div class="road" aria-hidden="true"><span>🚕</span></div>
+</header>
+
+<nav>
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="tutorial.html">Tutorial</a>
+        <a href="benefits.html">Benefits and Risks</a>
+        <a class="active" href="survey.html">Survey</a>
+        <a href="results.html">Results</a>
+        <a href="about.html">About</a>
+    </nav>
+
+<main class="container">
+
+    <section class="feedback">
+        <h2>Why We Are Collecting Feedback</h2>
+
+        <p>
+            We want to understand how people actually use this app,
+            what they like, and what they find difficult.
+            Your answers help us evaluate how useful and easy to
+            use the app is, and we analyse them in Excel to draw
+            conclusions for our project.
+        </p>
+
+        <p>
+            The survey takes about 2-3 minutes.
+            Responses are anonymous and used only for this
+            academic project.
+        </p>
+
+        <p>
+            Please answer honestly. There are no right or wrong answers.
+        </p>
+    </section>
+
+    <section class="form-section">
+        <h2>Complete Our Survey</h2>
+
+        <iframe
+            src="https://docs.google.com/forms/d/e/1FAIpQLSfO6MK-r0q_dexlmIpT25w4YqukyhDpcBk1T6mivGJuXk6Akg/viewform?embedded=true">
+        </iframe>
+
+        <p>If the form does not load, use the button below.</p>
+
+        <a class="btn"
+           href="https://docs.google.com/forms/d/e/1FAIpQLSfO6MK-r0q_dexlmIpT25w4YqukyhDpcBk1T6mivGJuXk6Akg/viewform?usp=dialog"
+           target="_blank">
+            Fill Out Survey
+        </a>
+    </section>
+
+    <section class="qr-section">
+        <h2>Scan QR Code</h2>
+
+        <p>
+            Scan this QR code using your mobile camera
+            to open our survey.
+        </p>
+
+        <img
+            src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfO6MK-r0q_dexlmIpT25w4YqukyhDpcBk1T6mivGJuXk6Akg%2Fviewform%3Fusp%3Ddialog"
+            alt="Survey QR Code">
+    </section>
+    <h3>HTML skills demonstration</h3>
+
+    <h2>Was this tutorial helpful?</h2>
+
+    <p>
+        This is a local HTML form prototype for
+        demonstrating form elements. It does not collect or
+        submit responses.
+    </p>
+
+    <form>
+
+        <label for="name">Name (optional)</label>
+        <input type="text" id="name" placeholder="Your name">
+
+        <fieldset>
+            <legend>Was this tutorial helpful?</legend>
+
+            <input type="radio" name="helpful" value="Yes">
+            <label>Yes</label>
+
+            <input type="radio" name="helpful" value="Somewhat">
+            <label>Somewhat</label>
+
+            <input type="radio" name="helpful" value="No">
+            <label>No</label>
+        </fieldset>
+
+        <br>
+
+        <label>Which section was most useful?</label>
+
+        <select>
+            <option>Choose a section</option>
+            <option>Home</option>
+            <option>Features</option>
+            <option>Tutorial</option>
+            <option>Benefits & Risks</option>
+            <option>Survey</option>
+            <option>Results</option>
+            <option>About</option>
+        </select>
+
+        <label>Any suggestion?</label>
+
+        <br>
+
+        <textarea rows="5" cols="35"
+        placeholder="Share a suggestion"></textarea>
+
+        <br>
+
+        <button type="button">Preview response</button>
+
+    </form>
+
+</main>
+
+<footer>
+    <p>Copyright &copy; 2026 inDrive Website Project</p>
+</footer>
+</body>
+</html>

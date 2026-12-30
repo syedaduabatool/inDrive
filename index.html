@@ -3,104 +3,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>inDrive – Home</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-     <header>
+    <header>
+        <span class="tagline">🚗 Your Ride, Your Choice</span>
         <h1>inDrive</h1>
-        <p>Your Ride, Your Choice</p>
-    </header>
+        <p>Name your fare. Pick your driver. Ride your way.</p>
+        <div class="road" aria-hidden="true"><span>🚕</span></div>
+</header>
     <nav>
-        <a href="index.html">Home</a>
-        <a href="rides.html">Available Rides</a>
-        <a href="account.html">Account</a>
+        <a class="active" href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="tutorial.html">Tutorial</a>
+        <a href="benefits.html">Benefits and Risks</a>
+        <a href="survey.html">Survey</a>
+        <a href="results.html">Results</a>
+        <a href="about.html">About</a>
     </nav>
-    <hr>
-     <section>
-        <h2>Introduction to Indrive</h2>
-        <p>
-            Indrive is an online ride-booking platform that connects passengers with drivers</p>
-        <p>Passengers can choose their pickup and destination location and offer a suitable fare for their journey</p>
-        <p>They can compare available rides and choose a driver according to their needs</p>
-        <p>Our aim is to provide simple,affordable and user friendly travel</p>
-        
-        
+
+    <div class="hero-actions">
+        <a class="btn" href="tutorial.html">Learn how to Sign up <span>→</span></a>
+        <a class="btn secondary" href="features.html">Discover inDrive features</a>
+    </div>
+
+    <section class="benefits">
+        <h2>Why People Love inDrive</h2>
+        <div class="benefit-container">
+            <div class="benefit-card"><div class="ic">💰</div><h3>Your Fare</h3><p>Offer a price you are happy with</p></div>
+            <div class="benefit-card"><div class="ic">🧑‍✈️</div><h3>Your Driver</h3><p>Compare offers and choose</p></div>
+            <div class="benefit-card"><div class="ic">🛡️</div><h3>Stay Safe</h3><p>Trip sharing, ratings and SOS</p></div>
+            <div class="benefit-card"><div class="ic">📱</div><h3>Easy Booking</h3><p>Book a ride in a few taps</p></div>
+        </div>
     </section>
-    
+
     <section>
-        <h2> Book Your Ride</h2>
-        <form>
-            <label>Pickup Location:</label>
-            <input type="text"
-    placeholder="Enter Pickup Location">
-            <br><br>
-            <label>Destination:</label>
-            <input type="text" placeholder="Enter your Destination">
-            <br><br>
-            <label>Travel Date:</label>
-            <input type="date">
-            <br><br>
-    
-            <label>Select Vehicle:</label>
-            <input type="text" placeholder="Choose Vehicle">
-            <br><br>
-            <label>Select Vehicle</label>
-            <select>
-                <option>Bike</option>
-                <option>Car</option>
-                <option>Rickshaw</option>
-            </select>
-            <br><br>
-            <label>your fare:</label>
-            <input type="number"  placeholder="Offer Your Fare">
-    
-            <br><br>
-            <input type="submit"  value="Find a Ride">      
-        </form>
+        <h2>Introduction to inDrive</h2>
+        <p>inDrive is an online ride-booking platform that connects passengers with drivers.</p>
+        <p>Passengers can choose their pickup and destination location and offer a suitable fare for their journey. They can compare available rides and choose a driver according to their needs. Drivers can accept the offer or suggest another price.</p>
+        <p>Our aim is to provide simple, affordable and user-friendly travel.</p>
     </section>
-    <hr>
+
     <section>
         <h2>Our Services</h2>
-        <ul>
-            <li>Bike Rides</li>
-            <li>Car Rides</li>
-            <li>Rickshaw Rides</li>
-            <li>Affortable Travel</li>
-            <li>Easy Ride Booking</li>
+        <ul class="chips">
+            <li>🏍️ Bike Rides</li>
+            <li>🚗 Car Rides</li>
+            <li>🛺 Rickshaw Rides</li>
+            <li>💸 Affordable Travel</li>
+            <li>⚡ Easy Ride Booking</li>
         </ul>
     </section>
-    <hr>
+
+    <section>
+        <h2>Purpose of our website</h2>
+        <p>The purpose of this website is to introduce the inDrive application, explain its features and guide users through its basic structure.</p>
+    </section>
+
+    <section class="benefits steps">
+        <h2>How it works</h2>
+        <div class="benefit-container"><div class="benefit-card"><h3>1. Set your route</h3><p>Enter pickup and destination</p></div><div class="benefit-card"><h3>2. Offer your fare</h3><p>Suggest the price you want</p></div><div class="benefit-card"><h3>3. Choose a driver</h3><p>Compare offers and ride</p></div></div>
+    </section>
+
+    <section class="cta">
+        <h2>Ready for your first ride?</h2>
+        <p>Follow our step-by-step tutorial and get started in minutes.</p>
+        <a class="btn" href="tutorial.html">Start the Tutorial →</a>
+    </section>
 
     <section>
         <h2>Contact Information</h2>
-        <p>Email: indrive@gmail.com</p>
-        <p>Location: Lahore, Pakistan</p>
-        <p>Phone Number:0312-456789</p>
+        <p>📧 Email: indrive@gmail.com</p>
+        <p>📍 Location: Lahore, Pakistan</p>
+        <p>📞 Phone Number: 0312-456789</p>
         <form>
             <label>Your name:</label>
-            <input type="text"
-    placeholder="Enter your name">
-            <br><br>
-            <label>Your  Email</label>
-            <input type="email"
-    placeholder="Enter your email">
-            <br><br>
+            <input type="text" placeholder="Enter your name">
+            <label>Your Email</label>
+            <input type="email" placeholder="Enter your email">
             <label>Subject:</label>
-            <input type="text"
-    placeholder="Enter Subject">
-            <br><br>
+            <input type="text" placeholder="Enter Subject">
             <label>Message:</label>
-            <br>
             <textarea rows="5" cols="30" placeholder="Write your message"></textarea>
-            <br><br>
-            <input type="submit"   value="Send Message">
+            <input type="submit" value="Send Message">
         </form>
-        
     </section>
-    
-    <footer>
 
+    <footer>
         <p>Copyright &copy; 2026 inDrive Website Project</p>
     </footer>
 </body>

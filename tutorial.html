@@ -2,20 +2,24 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inDrive – Tutorial</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <h1>How to use Indrive</h1>
         <p>Step-by-Step User Guide</p>
-    </header>
+        <div class="road" aria-hidden="true"><span>🚕</span></div>
+</header>
     <nav>
         <a href="index.html">Home</a>
         <a href="features.html">Features</a>
-        <a href="tutorials.html">Tutorial</a>
+        <a class="active" href="tutorial.html">Tutorial</a>
+        <a href="benefits.html">Benefits and Risks</a>
         <a href="survey.html">Survey</a>
+        <a href="results.html">Results</a>
+        <a href="about.html">About</a>
     </nav>
     <hr>
     <section>
@@ -27,7 +31,7 @@
     
     <section>
     <h2>Tutorial 1:Create an Account</h2>
-    <img src="c:\Users\Muzammil\Downloads\WhatsApp Image 2026-12-12 at 01.19.53.jpeg" alt="Create an Account" width="200">
+    <img src="images/WhatsApp Image 2026-12-12 at 01.19.53.jpeg" alt="Create an Account" width="200">
     <ol>
         <li>Select the Sign Up option</li>
         <li>Enter your name and phone number</li>
@@ -47,16 +51,18 @@
     <label>Phone:</label>
     <input type="tel" placeholder="Enter Phone Number">
     <br><br>
+    <label>Password:</label>
+    <input type="password" placeholder="Enter password">
     <label>Confirm Password:</label>
     <input type="password"  placeholder="Confirm password">
     <br><br>
     <button type="submit">Create Account</button>
 </form>
 <hr>
-  <section>
 <main>
+  <section>
     <h2>Tutorial 2:How to book a ride</h2>
-    <img src="c:\Users\Muzammil\Downloads\WhatsApp Image 2026-12-12 at 01.19.54.jpeg" alt="How to Book a Ride" width="200">
+    <img src="images/WhatsApp Image 2026-12-12 at 01.19.54.jpeg" alt="How to Book a Ride" width="200">
     <ol>
         <li>Open the application</li>
         <li>Enter your pickup location</li>
@@ -77,9 +83,6 @@
             <input type="date">
             <br><br>
     
-            <label>Select Vehicle:</label>
-            <input type="text" placeholder="Choose Vehicle">
-            <br><br>
             <label>Select Vehicle</label>
             <select>
                 <option>Bike</option>
@@ -98,37 +101,36 @@
     <hr>
 <main>
         <h2>Tutorial 3:Select a Driver</h2>
-        <img src="c:\Users\Muzammil\Downloads\WhatsApp Image 2026-12-12 at 01.19.54 (1).jpeg" alt="Select a Driver" width="200">
+        <img src="images/WhatsApp Image 2026-12-12 at 01.19.54 (1).jpeg" alt="Select a Driver" width="200">
         <ol>
             <li>View the available drivers offers</li>
             <li>Compare the offer fares</li>
             <li>Check drivers and vehicles information</li>
-            <li>Select a suitable diver</li>
+            <li>Select a suitable driver</li>
             <li>Confirm your ride details</li>
         </ol>
 <h3>Available Drivers</h3>
-        <section>
-            <h2>Driver 1</h2>
+<div class="benefit-container">
+        <div class="benefit-card driver"><h3>Driver 1</h3>
             <p>Name:Ahmad</p>
             <p>Car:Toyota</p>
             <p>Fare: Rs.500</p>
             <button>Select Driver</button>
-        </section>
-        <section>
-            <h2>Driver 2</h2>
+        </div>
+        <div class="benefit-card driver"><h3>Driver 2</h3>
             <p>Name:Ali</p>
             <p>Car:Suzuki Alto</p>
             <p>Fare: Rs.467</p>
             <button>Select Driver</button>
-         </section>
-         <section>
-            <h2>Driver 3</h2>
+         </div>
+         <div class="benefit-card driver"><h3>Driver 3</h3>
             <p>Name:Arham</p>
             <p>Car:Range Rover</p>
-            <p>Fare: 879</p>
+            <p>Fare: Rs.879</p>
             <button>Select Driver</button>
-         </section>
-    </main>
+         </div>
+    </div>
+</main>
 <main>
 <section>
     <h2>Tutorial 4:Check Ride History</h2>
@@ -139,7 +141,7 @@
     </ol>
 
 <h3>Ride History</h3>
-<img src="c:\Users\Muzammil\Downloads\WhatsApp Image 2026-12-12 at 01.19.55.jpeg" alt="Ride History" width="200">
+<img src="images/WhatsApp Image 2026-12-12 at 01.19.55.jpeg" alt="Ride History" width="200">
 <p>Ride 1: Lahore to Johar Town </p>
 <p>Fare: Rs.500</p>
 <p>Ride 2: Lahore to Gulberg</p>
